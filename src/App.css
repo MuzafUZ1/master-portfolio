@@ -11,3 +11,458 @@
 }
 
 
+
+@media (max-width: 1024px) {
+
+    .container {
+        padding: 0 25px;
+    }
+
+    .nav_box-pictures {
+        gap: 55px;
+    }
+
+    .main_frontend-boxs {
+        width: 380px;
+    }
+
+    .nav-description h1 {
+        font-size: 45px;
+    }
+
+    .Nav-mini_description h4 {
+        font-size: 24px;
+    }
+
+    .Main_photonav {
+        width: 260px;
+        height: 260px;
+    }
+
+    .Main_photonav img {
+        width: 220px;
+        height: 330px;
+    }
+
+    .aboutbox-disps {
+        gap: 35px;
+    }
+
+    .aboutme_image img {
+        width: 320px;
+        height: 320px;
+    }
+
+    .variantbox {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .servicesbox-boxitem {
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .servicesbox-textmain {
+        flex: 1 1 280px;
+    }
+
+    .contact-main {
+        grid-template-columns: 1fr 1.5fr;
+        gap: 25px;
+    }
+}
+
+
+@media (max-width: 768px) {
+
+    .Header_main {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .main_header-descipription h1 {
+        font-size: 25px;
+    }
+
+    .main_header-tags {
+        gap: 18px;
+    }
+
+    .main_header-tags a {
+        font-size: 14px;
+    }
+
+    .Main_icons {
+        font-size: 20px;
+        gap: 13px;
+    }
+
+    .main_nav {
+        min-height: auto;
+        padding: 70px 0;
+    }
+
+    .nav_box-pictures {
+        flex-direction: column-reverse;
+        gap: 45px;
+    }
+
+    .Main_navdisps {
+        gap: 22px;
+    }
+
+    .main_frontend-boxs {
+        width: 100%;
+    }
+
+    .nav-description h1 {
+        font-size: 42px;
+    }
+
+    .Nav-mini_description h4 {
+        font-size: 23px;
+    }
+
+    .Navdescriptionuz p {
+        font-size: 16px;
+    }
+
+    .Main_photonav {
+        width: 240px;
+        height: 240px;
+    }
+
+    .Main_photonav img {
+        width: 200px;
+        height: 300px;
+    }
+
+    .aboutbox-disps {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .aboutme_image img {
+        width: 100%;
+        max-width: 400px;
+        height: 340px;
+    }
+
+    .Byaboutme-text {
+        max-width: 550px;
+        width: 100%;
+    }
+
+    .Aboutme_yearstest {
+        gap: 12px;
+    }
+
+    .aboutme_displaymenu {
+        padding: 15px 8px;
+    }
+
+    .aboutme_displaymenu h4 {
+        font-size: 19px;
+    }
+
+    .skillsbox-btns {
+        gap: 18px;
+    }
+
+    .variantbox {
+        gap: 15px;
+    }
+
+    .servicesbox-boxitem {
+        flex-wrap: wrap;
+    }
+
+    .servicesbox-textmain {
+        flex: 1 1 45%;
+    }
+
+    .recent_tab-menu {
+        flex-wrap: wrap;
+    }
+
+    .contact-main {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-info {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .container {
+        padding: 0 16px;
+    }
+
+    .Header_main {
+        justify-content: center;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .main_header-descipription h1 {
+        font-size: 24px;
+    }
+
+    .main_header-tags {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 14px;
+    }
+
+    .main_header-tags a {
+        font-size: 13px;
+    }
+
+    .Main_icons {
+        justify-content: center;
+        font-size: 19px;
+    }
+
+    .main_nav {
+        padding: 55px 0;
+    }
+
+    .nav_box-pictures {
+        gap: 35px;
+    }
+
+    .Main_navdisps {
+        gap: 14px;
+        align-items: flex-start;
+    }
+
+    .main_logo-icons {
+        font-size: 21px;
+        gap: 18px;
+    }
+
+    .nav-description h1 {
+        font-size: 32px;
+    }
+
+    .Nav-mini_description h4 {
+        font-size: 19px;
+    }
+
+    .Navdescriptionuz p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .Main_photonav {
+        width: 190px;
+        height: 190px;
+        border-radius: 30px;
+    }
+
+    .Main_photonav img {
+        width: 160px;
+        height: 240px;
+    }
+
+    .Aboutbox {
+        padding: 45px 0;
+    }
+
+    .AboutMe-texts {
+        margin-bottom: 35px;
+    }
+
+    .AboutMe-texts h1 {
+        font-size: 29px;
+    }
+
+    .AboutMe-texts p {
+        font-size: 14px;
+    }
+
+    .aboutme_image img {
+        height: 270px;
+    }
+
+    .aboutme_fullstackname h1 {
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+
+    .Aboutme_yearstest {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .aboutme_displaymenu {
+        flex: 1 1 40%;
+    }
+
+    .aboutme_displaymenu h4 {
+        font-size: 18px;
+    }
+
+    .main_aboutme_btn {
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+
+    .myskils {
+        padding: 45px 10px;
+    }
+
+    .skills-box-description h1 {
+        font-size: 29px;
+    }
+
+    .skillsbox-btns {
+        gap: 14px;
+    }
+
+    .skillsbox-btns button {
+        font-size: 13px;
+    }
+
+    .variantbox {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .variantchild {
+        padding: 19px;
+    }
+
+    .skill-top h1 {
+        font-size: 15px;
+    }
+
+    .services {
+        padding: 45px 10px;
+    }
+
+    .servicesbox-description h1 {
+        font-size: 28px;
+    }
+
+    .servicesbox-description p {
+        font-size: 14px;
+    }
+
+    .servicesbox-boxitem {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .servicesbox-textmain {
+        width: 100%;
+        padding: 25px;
+        padding-top: 35px;
+    }
+
+    .servicesbox-textbox h1 {
+        font-size: 20px;
+    }
+
+    .Recent_works {
+        padding: 45px 0;
+    }
+
+    .recentwork-maxdescr h1 {
+        font-size: 26px;
+    }
+
+    .recent_tab-menu {
+        gap: 8px;
+    }
+
+    .recent_tab-menu button {
+        padding: 9px 13px;
+        font-size: 12px;
+    }
+
+    .mainboxs {
+        grid-template-columns: 1fr;
+    }
+
+    .mainbox img {
+        height: 180px;
+    }
+
+    .contact {
+        padding: 45px 0;
+    }
+
+    .contact-title {
+        margin-bottom: 30px;
+    }
+
+    .contact-title h1 {
+        font-size: 27px;
+    }
+
+    .contact-info {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .contact-card {
+        padding: 16px;
+    }
+
+    .contact-description p {
+        font-size: 11px;
+        overflow-wrap: anywhere;
+    }
+
+    .contact-inputs {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-form button {
+        width: 100%;
+        height: 46px;
+    }
+}
+
+
+@media (max-width: 360px) {
+
+    .main_header-tags {
+        gap: 10px;
+    }
+
+    .main_header-tags a {
+        font-size: 12px;
+    }
+
+    .nav-description h1 {
+        font-size: 27px;
+    }
+
+    .Nav-mini_description h4 {
+        font-size: 17px;
+    }
+
+    .Main_photonav {
+        width: 165px;
+        height: 165px;
+    }
+
+    .Main_photonav img {
+        width: 140px;
+        height: 210px;
+    }
+
+    .AboutMe-texts h1 {
+        font-size: 26px;
+    }
+
+    .aboutme_displaymenu {
+        flex: 1 1 100%;
+    }
+}
