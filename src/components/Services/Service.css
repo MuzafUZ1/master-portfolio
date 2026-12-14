@@ -1,0 +1,86 @@
+.services {
+    padding: 60px 20px;
+}
+.servicesbox-description {
+    text-align: center;
+    display: flex;  
+    flex-direction: column;
+    gap: 10px;
+}
+
+.servicesbox-description h1{
+    color: #2563eb;
+    font-weight: 900;
+    margin: 0;
+}
+.servicesbox-description p {
+    color: rgba(0, 0, 0, 0.698);
+    font-size: 16px;
+    margin: 0;
+}
+.servicesbox-boxitem {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    padding: 20px 0;
+}
+.servicesbox-textmain {
+    border-radius: 12px;
+    padding: 35px;
+    padding-top: 70px;
+    justify-content: center;
+    box-shadow: 0 4px 12px #00000035;
+    transition: 0.3s ease;
+}
+.servicesbox-textmain:hover {
+    transform: translateY(-10px);
+    background-color: #2563eb;
+    color: #ffffff;
+    box-shadow: 0 4px 12px #00000035;
+}
+.servicesbox-textmain:hover .servicesbox-iconbox,
+.servicesbox-textmain:hover .servicesbox-textbox h1,
+.servicesbox-textmain:hover .servicesbox-textbox p,
+.servicesbox-textmain:hover .servicesbox-textbox-bonusicon p,
+.servicesbox-textmain:hover .servicesbox-textbox-bonusicon svg {
+  color: #ffffff;
+}
+.servicesbox-textmain:hover .servicesbox-textbox-bonusicon svg {
+    transform: translateX(8px);
+}
+.servicesbox-iconbox {
+    font-size: 30px;
+    color: #2563eb;
+    margin: 0;
+    padding: 0;
+}
+.servicesbox-textbox {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.servicesbox-textbox h1 {
+    font-size: 22px;
+    font-weight: 700;
+    color: black;
+    margin: 0;
+    padding: 6px 0;
+}
+.servicesbox-textbox-bonusicon {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.servicesbox-textbox-bonusicon p {
+    font-size: 14px;
+    color: #2563eb;
+    margin: 0;
+}
+.servicesbox-textbox-bonusicon svg {
+    font-size: 14px;
+    font-weight: 400;
+    color: #2563eb;
+    transition: 0.4s ease;
+    margin-top: 3px;
+}
+

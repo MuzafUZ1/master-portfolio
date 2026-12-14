@@ -1,0 +1,119 @@
+.Aboutbox {
+    padding: 60px 0;
+}
+
+.Main-aboutbox {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.AboutMe-texts {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.AboutMe-texts h1 {
+    font-size: 38px;
+    font-weight: 700;
+    color: #2563eb;
+    margin: 0 0 8px 0;
+}
+
+.AboutMe-texts p {
+    font-size: 16px;
+    color: #333;
+    margin: 0;
+}
+
+.aboutbox-disps {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 65px;
+    max-width: 1050px;
+    width: 100%;
+}
+
+.aboutme_image img {
+    width: 380px;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 16px;
+    display: block;
+}
+
+.Byaboutme-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    max-width: 520px;
+}
+
+.aboutme_fullstackname h1 {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.7;
+    color: #555;
+    margin: 0 0 30px 0;
+}
+
+.Aboutme_yearstest {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 32px;
+    width: 100%;
+}
+
+.aboutme_displaymenu {
+    flex: 1;
+    border: 1px solid #93c5fd;
+    border-radius: 12px;
+    padding: 18px 14px;
+    text-align: center;
+    background-color: #fff;
+    transition: 0.4s;
+}
+
+.aboutme_displaymenu:hover {
+   transform: translateY(-10px);
+}
+
+.aboutme_displaymenu h4 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #2563eb;
+    margin: 0 0 6px 0;
+}
+
+.aboutme_displaymenu p {
+    font-size: 13px;
+    color: #555;
+    margin: 0;
+}
+
+.main_aboutme_btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #2563eb;
+    color: #ffffff;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    padding: 14px 28px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.main_aboutme_btn:hover {
+    background-color: transparent;
+    border: 1px solid #2563eb;
+    color: #2563eb;
+    transform: translateX(10px);
+}
+
+.main_aboutme_btn p {
+    margin: 0;
+}

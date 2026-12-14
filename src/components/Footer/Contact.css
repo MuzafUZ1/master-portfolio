@@ -1,0 +1,130 @@
+
+.contact {
+    width: 100%;
+    padding: 70px 0;
+    background: #fff;
+}
+
+.contact .container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.contact-title {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.contact-title h1 {
+    color: #2864df;
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.contact-title p {
+    color: #999;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.contact-main {
+    display: grid;
+    grid-template-columns: 0.9fr 1.8fr;
+    gap: 38px;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.contact-card {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    padding: 19px 20px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.045);
+}
+
+.contact-icon {
+    color: #2864df;
+    font-size: 19px;
+    display: flex;
+}
+
+.contact-description h3 {
+    font-size: 15px;
+    color: #292929;
+    margin-bottom: 5px;
+}
+
+.contact-description p {
+    color: #888;
+    font-size: 12px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-inputs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: #f8f9fb;
+    border-radius: 9px;
+    padding: 15px;
+    font-size: 12px;
+    color: #333;
+    font-family: inherit;
+}
+
+.contact-form input {
+    height: 48px;
+}
+
+.contact-form textarea {
+    height: 110px;
+    resize: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    box-shadow: 0 0 0 1px #2864df;
+}
+
+.contact-form button {
+    width: 162px;
+    height: 43px;
+    border: none;
+    border-radius: 10px;
+    background: #2864df;
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background: #174dbb;
+}

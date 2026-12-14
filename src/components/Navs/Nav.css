@@ -1,0 +1,83 @@
+.main_nav {
+    width: 100%;
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    padding: 50px 0;
+}
+.nav_box-pictures {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 140px;
+}
+.Main_navdisps {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.main_logo-icons {
+    display: flex;
+    flex-direction: column;
+    color: #0000ffd5;
+    gap: 15px;
+    font-size: 25px;
+}
+.icon-github {
+    transition: 0.3s ease;
+}
+.icon-github:hover {
+    transform: translateX(5px);
+}
+.main_frontend-boxs {
+    display: flex;
+    flex-direction: column;
+    width: 450px;
+    gap: 12px;
+}
+.nav-description h1 {
+    font-size: 58px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.Nav-mini_description h4 {
+    font-size: 29px;
+    margin: 0;
+    color: #0000ff9f;
+    font-weight: 500;
+}
+
+.Navdescriptionuz p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #555;
+    margin: 5px 0;
+}
+.navmain_dispsgap {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.Main_photonav {
+    width: 310px;
+    height: 310px;
+    border-radius: 45px;
+    transform: rotate(-45deg);
+    background-color: #2563eb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.Main_photonav img {
+    width: 250px;
+    height: 375px;
+    object-fit: cover;
+    transform: rotate(45deg);
+    position: relative;
+    left: -15px;
+    top: 5px;
+}
